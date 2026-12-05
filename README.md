@@ -3,7 +3,7 @@
 
 ## workflows
 
-1. Update config.yaml
+1. Update config.yaml (Upload data in github-> Extract the data)
 2. Update schema.yaml
 3. Update params.yaml
 4. Update the entity
